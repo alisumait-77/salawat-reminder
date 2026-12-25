@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 320px;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #263c32;
+}
+
+.container {
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 19px;
+    color: #245642;
+}
+
+header p {
+    font-size: 12px;
+    color: #888888;
+    margin-top: 5px;
+}
+
+.salawat {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.symbol {
+    font-size: 35px;
+    color: #b99855;
+    margin-bottom: 10px;
+}
+
+.salawat h2 {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #245642;
+}
+
+.salawat p {
+    font-size: 12px;
+    color: #888888;
+    margin-top: 5px;
+}
+
+.settings {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting-row label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#reminder-toggle {
+    border: none;
+    border-radius: 20px;
+    padding: 7px 17px;
+    background: #245642;
+    color: white;
+    cursor: pointer;
+}
+
+#interval {
+    padding: 7px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    background: white;
+    color: #245642;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 12px;
+    border-top: 1px solid #eeeeee;
+}
+
+footer p {
+    font-size: 11px;
+    color: #999999;
+}

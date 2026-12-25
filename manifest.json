@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Salawat Reminder",
+    "version": "1.0.0",
+    "description": "A simple extension that reminds users to send Salawat upon Prophet Muhammad ﷺ.",
+    "permissions": [
+        "alarms",
+        "notifications",
+        "storage"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html"
+    }
+}

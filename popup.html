@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salawat Reminder</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <main class="container">
+
+        <header>
+            <h1>Salawat Reminder</h1>
+            <p>A gentle daily reminder</p>
+        </header>
+
+        <section class="salawat">
+            <div class="symbol">ﷺ</div>
+            <h2>اللهم صلِّ وسلم على نبينا محمد</h2>
+            <p>Remember to send Salawat</p>
+        </section>
+
+        <section class="settings">
+
+            <div class="setting-row">
+                <label for="reminder-toggle">Reminders</label>
+                <button id="reminder-toggle" type="button">
+                    OFF
+                </button>
+            </div>
+
+            <div class="setting-row">
+                <label for="interval">Reminder interval</label>
+                <select id="interval">
+                    <option value="15">15 minutes</option>
+                    <option value="30">30 minutes</option>
+                    <option value="60">60 minutes</option>
+                </select>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Stay Connected</p>
+        </footer>
+
+    </main>
+
+    <script src="popup.js"></script>
+</body>
+</html>
