@@ -23,8 +23,8 @@ The project was built using HTML, CSS, and JavaScript, along with Chrome APIs fo
 
 #### Installation:
 
-1. Download the project folder.
+1. Download the repository as a ZIP file and extract it.
 2. Open Google Chrome and visit `chrome://extensions`.
 3. Enable Developer mode.
-4. Click **Load unpacked**.
+4. Click Load unpacked.
 5. Select the folder containing `manifest.json`.
